@@ -1,4 +1,4 @@
-# Noko Player -- Descargas
+# NokoPlayer -- Descargas
 
 Reproductor IPTV para Android TV / Fire TV Stick. Este repo solo aloja
 el APK de instalación -- el código fuente de la app es privado.
@@ -9,6 +9,6 @@ el APK de instalación -- el código fuente de la app es privado.
    en https://nokoplayer.com/instalar).
 
 ## Nota
-Noko Player es un reproductor -- no aloja ni distribuye ningún canal ni
+NokoPlayer es un reproductor -- no aloja ni distribuye ningún canal ni
 contenido audiovisual. Cada usuario conecta la app a su propio
 proveedor IPTV ya contratado.
